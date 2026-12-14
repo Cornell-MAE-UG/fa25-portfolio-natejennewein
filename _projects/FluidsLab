@@ -22,4 +22,4 @@ The blade was evaluated experimentally using a wind turbine test setup with a va
 
 I contributed to the aerodynamic design and performance evaluation of the turbine blade, including calculations used to determine the chord distribution, pitch angles, and predicted mechanical loads. I also worked on the experimental data analysis in MATLAB, developing performance plots to evaluate the relationship between wind speed, rotational speed, and coefficient of power. Through this project, I gained experience applying fluid mechanics, aerodynamic modeling, experimental testing, and data analysis to a practical mechanical engineering design problem.
 
-![Graph of Results ]({{ "/assets/images/Graph.png" | relative_url }})
+![Graph of Results]({{ "/assets/images/Graph.png" | relative_url }}) 
