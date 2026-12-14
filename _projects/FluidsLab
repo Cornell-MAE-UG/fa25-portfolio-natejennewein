@@ -2,6 +2,7 @@
 layout: project
 title: Fluids Blade Design
 description: Fluids Project
+technologies: [Matlab, CAD]
 image: /assets/images/blade.png
 ---
 
