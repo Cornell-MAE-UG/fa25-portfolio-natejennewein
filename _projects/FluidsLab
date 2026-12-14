@@ -1,0 +1,22 @@
+---
+layout: project
+title: Engineers and Society Portfolio Article
+description: Essay for Ethics course
+image: /assets/images/blade.png
+---
+
+### Project Overview ###
+
+As part of MAE 4272: Fluids & Heat Transfer Laboratory at Cornell University, my team designed, manufactured, and experimentally evaluated a small-scale wind turbine blade to maximize power extraction at a target wind speed of 10 m/s and rotational speed of 1,500 RPM. The project focused on improving aerodynamic performance while satisfying geometric, torque, and structural constraints. Our design utilized a NACA 4412 airfoil and incorporated a variable chord distribution and progressively decreasing pitch angle to optimize aerodynamic efficiency.
+
+### Design Process ###
+
+Our team used aerodynamic principles and Blade Element Momentum theory to develop the blade geometry. We calculated the local flow angle and Reynolds number along the blade span, then applied the Schmitz chord-length equation to determine an appropriate chord distribution. Using these calculations, we developed the blade geometry across 12 spanwise locations. We also evaluated predicted torque and root bending stress to ensure the design remained within the specified mechanical constraints. Iterations to the blade span and geometry were made to balance power generation with structural reliability.
+
+### Testing & Performance Evaluation ###
+
+The blade was evaluated experimentally using a wind turbine test setup with a variable torque brake. We collected rotational speed, wind speed, torque, and mechanical power measurements across multiple operating conditions. MATLAB was used to analyze the data and generate power versus rotational speed, coefficient of power versus tip-speed ratio, and coefficient of power versus wind speed plots. Our blade achieved a maximum mechanical power output of 3.315 W and a maximum coefficient of power of 0.148. Although equipment limitations prevented testing at the original design conditions, the results provided insight into the blade’s operating range, aerodynamic efficiency, and opportunities for future optimization.
+
+### My Contribution ###
+
+I contributed to the aerodynamic design and performance evaluation of the turbine blade, including calculations used to determine the chord distribution, pitch angles, and predicted mechanical loads. I also worked on the experimental data analysis in MATLAB, developing performance plots to evaluate the relationship between wind speed, rotational speed, and coefficient of power. Through this project, I gained experience applying fluid mechanics, aerodynamic modeling, experimental testing, and data analysis to a practical mechanical engineering design problem.
