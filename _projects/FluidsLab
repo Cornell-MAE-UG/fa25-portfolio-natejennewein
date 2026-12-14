@@ -5,7 +5,6 @@ description: Fluids Project
 technologies: [Matlab, CAD]
 image: /assets/images/blade.png
 ---
-
 ### Project Overview ###
 
 As part of MAE 4272: Fluids & Heat Transfer Laboratory at Cornell University, my team designed, manufactured, and experimentally evaluated a small-scale wind turbine blade to maximize power extraction at a target wind speed of 10 m/s and rotational speed of 1,500 RPM. The project focused on improving aerodynamic performance while satisfying geometric, torque, and structural constraints. Our design utilized a NACA 4412 airfoil and incorporated a variable chord distribution and progressively decreasing pitch angle to optimize aerodynamic efficiency.
